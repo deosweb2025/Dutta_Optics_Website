@@ -30,7 +30,7 @@ import headerContact from "../assets/images/header_contact_new.jpg";
 
 export const siteData = {
   company: {
-    name: "Dutta Optical",
+    name: "Dutta Optics (New)",
     tagline: "Your Vision, Our Priority",
     owner: "Billalur Rahaman",
     description: "Premium optical store providing high-quality eyeglasses, sunglasses, and professional eye care services in Kolkata.",
@@ -51,7 +51,7 @@ export const siteData = {
   },
 
   location: {
-    address: "DUTTA OPTICS ( NEW ), 33 MG ROAD , KOLKATA ( LANDMARK - NEAR PURABI CINEMA ), Kolkata, West Bengal, 700009",
+    address: "33, M.G. Road, Kolkata-700009",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4039.033340354623!2d88.45967087530062!3d22.576899779488684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjLCsDM0JzM2LjgiTiA4OMKwMjcnNDQuMSJF!5e1!3m2!1sen!2sin!4v1791268771196!5m2!1sen!2sin",
   },
 

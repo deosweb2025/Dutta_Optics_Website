@@ -104,7 +104,7 @@ const WhyChooseUs = () => {
           <div className="lg:col-span-5" ref={headingRef}>
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-primary-light/25 text-primary-light text-xs font-semibold tracking-[0.2em] uppercase mb-6">
               <span className="w-2 h-2 rounded-full bg-primary-light animate-pulse"></span>
-              The Dutta Optical Advantage
+              The Dutta Optics (New) Advantage
             </div>
             <h2 className="text-4xl md:text-5xl font-script font-normal tracking-wide mb-6 leading-tight heading-underline heading-underline-left">
               Why we are the <span className="text-primary">trusted choice</span> for your eyes.

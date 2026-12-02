@@ -21,8 +21,8 @@ const Logo = ({ className = "", dark = false }) => {
         <span className={`text-3xl font-script font-semibold tracking-tight leading-none ${dark ? "text-white" : "text-secondary"}`}>
           Dutta
         </span>
-        <span className={`text-[0.65rem] md:text-xs font-semibold tracking-[0.34em] uppercase leading-none mt-1 ${dark ? "text-primary-light" : "text-primary"}`}>
-          Optical
+        <span className={`text-[0.62rem] md:text-[0.7rem] font-semibold tracking-[0.22em] uppercase leading-none mt-1 ${dark ? "text-primary-light" : "text-primary"}`}>
+          Optics (New)
         </span>
       </div>
     </div>
