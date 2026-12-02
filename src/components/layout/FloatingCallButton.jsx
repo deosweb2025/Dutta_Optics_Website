@@ -8,7 +8,7 @@ const FloatingCallButton = () => {
         href={`https://wa.me/91${siteData.contact.whatsapp}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="bg-[#25D366] text-white p-3 rounded-full shadow-lg hover:scale-110 transition-transform duration-300 flex items-center justify-center"
+        className="bg-[#25D366] text-white p-3.5 rounded-full shadow-[0_10px_25px_-5px_rgba(37,211,102,0.5)] hover:scale-110 transition-all duration-300 flex items-center justify-center border border-white/20"
         aria-label="WhatsApp Us"
       >
         <svg
@@ -24,7 +24,7 @@ const FloatingCallButton = () => {
       
       <a
         href={`tel:${siteData.contact.phone}`}
-        className="bg-primary text-white p-3 rounded-full shadow-lg hover:scale-110 transition-transform duration-300 flex items-center justify-center"
+        className="bg-gradient-to-br from-primary to-primary-light text-secondary p-3.5 rounded-full shadow-[0_10px_25px_-5px_rgba(184,137,51,0.55)] hover:scale-110 transition-all duration-300 flex items-center justify-center border border-white/25"
         aria-label="Call Us"
       >
         <Phone size={28} />

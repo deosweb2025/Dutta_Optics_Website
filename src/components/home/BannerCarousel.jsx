@@ -76,7 +76,7 @@ const BannerCarousel = () => {
   return (
     <section className="w-full py-8 md:py-12 bg-white overflow-hidden">
       <div className="container mx-auto px-4 max-w-7xl">
-        <div className="relative w-full h-[350px] md:h-[450px] overflow-hidden rounded-[2rem] shadow-2xl">
+        <div className="relative w-full h-[350px] md:h-[450px] overflow-hidden rounded-[2rem] shadow-[0_25px_60px_-15px_rgba(7,11,20,0.3)] border border-primary/20">
           
           {/* Slider Container */}
           <div 

@@ -1,18 +1,28 @@
-import pic1 from "../assets/images/pic1.jpeg";
-import pic2 from "../assets/images/pic2.jpeg";
-import pic3 from "../assets/images/pic3.jpeg";
-import pic4 from "../assets/images/pic4.jpeg";
-import pic5 from "../assets/images/pic5.jpeg";
-import pic6 from "../assets/images/pic6.jpeg";
-import pic7 from "../assets/images/pic7.jpeg";
-import pic8 from "../assets/images/pic8.jpeg";
-import pic9 from "../assets/images/pic9.jpeg";
-import pic10 from "../assets/images/pic10.jpeg";
-import pic11 from "../assets/images/pic11.jpeg";
-import pic12 from "../assets/images/pic12.jpeg";
-import pic13 from "../assets/images/pic13.jpeg";
-import pic14 from "../assets/images/pic14.jpeg";
-import pic15 from "../assets/images/pic15.jpeg";
+import pic1 from "../assets/images/pic1 (1).jpeg";
+import pic2 from "../assets/images/pic1 (2).jpeg";
+import pic3 from "../assets/images/pic1 (3).jpeg";
+import pic4 from "../assets/images/pic1 (4).jpeg";
+import pic5 from "../assets/images/pic1 (5).jpeg";
+import pic6 from "../assets/images/pic1 (6).jpeg";
+import pic7 from "../assets/images/pic1 (7).jpeg";
+import pic8 from "../assets/images/pic1 (8).jpeg";
+import pic9 from "../assets/images/pic1 (9).jpeg";
+import pic10 from "../assets/images/pic1 (10).jpeg";
+import pic11 from "../assets/images/pic1 (11).jpeg";
+import pic12 from "../assets/images/pic1 (12).jpeg";
+import pic13 from "../assets/images/pic1 (13).jpeg";
+import pic14 from "../assets/images/pic1 (14).jpeg";
+import pic15 from "../assets/images/pic1 (15).jpeg";
+import pic16 from "../assets/images/pic1 (16).jpeg";
+import pic17 from "../assets/images/pic1 (17).jpeg";
+import pic18 from "../assets/images/pic1 (18).jpeg";
+import pic19 from "../assets/images/pic1 (19).jpeg";
+import pic20 from "../assets/images/pic1 (20).jpeg";
+import pic21 from "../assets/images/pic1 (21).jpeg";
+import pic22 from "../assets/images/pic1 (22).jpeg";
+import pic23 from "../assets/images/pic1 (23).jpeg";
+import pic24 from "../assets/images/pic1 (24).jpeg";
+import pic25 from "../assets/images/pic1 (25).jpeg";
 
 import headerAbout from "../assets/images/header_about_new.jpg";
 import headerServices from "../assets/images/services_header_eyewear.jpg";
@@ -21,7 +31,7 @@ import headerContact from "../assets/images/header_contact_new.jpg";
 
 export const siteData = {
   company: {
-    name: "Newtown Optical",
+    name: "Dutta Optical",
     tagline: "Your Vision, Our Priority",
     owner: "Billalur Rahaman",
     description: "Premium optical store providing high-quality eyeglasses, sunglasses, and professional eye care services in Kolkata.",
@@ -42,7 +52,7 @@ export const siteData = {
   },
 
   location: {
-    address: "CE/1/C/127, Street No 240, Newtown, AA-1C, Kolkata (Landmark - Opposite Axis Mall, Indian Oil Petrol Pump), North 24 Parganas, West Bengal, 700156",
+    address: "DUTTA OPTICS ( NEW ), 33 MG ROAD , KOLKATA ( LANDMARK - NEAR PURABI CINEMA ), Kolkata, West Bengal, 700009",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4039.033340354623!2d88.45967087530062!3d22.576899779488684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjLCsDM0JzM2LjgiTiA4OMKwMjcnNDQuMSJF!5e1!3m2!1sen!2sin!4v1791268771196!5m2!1sen!2sin",
   },
 
@@ -136,6 +146,8 @@ export const siteData = {
   ],
 
   gallery: [
-    pic1, pic2, pic3, pic4, pic5, pic6, pic7, pic8, pic9, pic10, pic11, pic12, pic13, pic14, pic15
+    pic1, pic2, pic3, pic4, pic5, pic6, pic7, pic8, pic9, pic10,
+    pic11, pic12, pic13, pic14, pic15, pic16, pic17, pic18, pic19, pic20,
+    pic21, pic22, pic23, pic24, pic25
   ]
 };

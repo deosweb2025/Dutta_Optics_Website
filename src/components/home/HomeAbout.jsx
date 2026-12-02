@@ -111,7 +111,7 @@ const HomeAbout = ({ hideLink }) => {
             </h2>
             
             <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-              At <strong className="text-secondary">{siteData.company.name}</strong>, we believe that clear vision is not just a necessity, but a lifestyle. Located in the heart of Newtown, Kolkata, we have been serving our community with premium eye care services.
+              At <strong className="text-secondary">{siteData.company.name}</strong>, we believe that clear vision is not just a necessity, but a lifestyle. Located in the heart of MG Road, Kolkata, we have been serving our community with premium eye care services.
             </p>
             
             <p className="text-lg text-slate-600 mb-10 leading-relaxed">

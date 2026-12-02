@@ -9,17 +9,17 @@ const Footer = () => {
       {/* Premium Texture & Lighting Effects */}
       <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] mix-blend-screen pointer-events-none z-0"></div>
       <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-sky-500/10 rounded-full blur-[100px] mix-blend-screen pointer-events-none z-0"></div>
-      
+
       {/* Marble Texture Image */}
-      <div 
-        className="absolute inset-0 opacity-40 mix-blend-luminosity pointer-events-none z-0" 
-        style={{ 
+      <div
+        className="absolute inset-0 opacity-40 mix-blend-luminosity pointer-events-none z-0"
+        style={{
           backgroundImage: `url(${footerTexture})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}
       ></div>
-      
+
       {/* Dark gradient overlay to ensure text readability */}
       <div className="absolute inset-0 bg-gradient-to-t from-[#050b14] via-[#050b14]/80 to-[#050b14]/40 z-0"></div>
 

@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #0284c7; /* Sky 600 */
-  --color-primary-light: #38bdf8; /* Sky 400 */
-  --color-secondary: #0f172a; /* Slate 900 */
-  --color-accent: #f59e0b;
+  --color-primary: #b88933; /* Champagne Gold */
+  --color-primary-light: #e4c171; /* Luminous Gold */
+  --color-secondary: #070b14; /* Deep Luxury Obsidian */
+  --color-accent: #d4af37;
   --color-background: #ffffff;
-  --color-surface: #f8fafc;
+  --color-surface: #faf8f5; /* Warm Ivory */
   --color-text: #0f172a;
-  --color-muted: #64748b;
-  --color-border: #e2e8f0;
-  --font-script: 'Playball', cursive;
+  --color-muted: #5c6678;
+  --color-border: #e7e2d8;
+  --font-script: 'Cormorant Garamond', Georgia, serif;
 }
 
 @keyframes expandLine {
@@ -35,11 +35,10 @@
   left: 50%;
   bottom: 0;
   transform: translateX(-50%);
-  height: 3px;
-  background-color: var(--color-primary);
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-light));
   border-radius: 9999px;
   animation: expandLine 1s ease-out forwards;
-  /* Add an animation delay to ensure it plays nicely on scroll, or we use a scroll trigger class */
 }
 
 /* For left-aligned headings */
@@ -63,10 +62,12 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--color-text);
   background-color: var(--color-background);
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 * {
@@ -102,10 +103,11 @@ body {
 .premium-card {
   position: relative;
   overflow: hidden;
-  border-radius: 1rem;
-  background-color: transparent;
-  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-  border: 1px solid transparent;
+  border-radius: 1.25rem;
+  background-color: #ffffff;
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  border: 1px solid rgba(184, 137, 51, 0.18);
+  box-shadow: 0 10px 30px -12px rgba(7, 11, 20, 0.08);
 }
 
 .premium-card::before {
@@ -118,12 +120,13 @@ body {
   height: 150%;
   background: conic-gradient(
     transparent 0deg,
-    transparent 270deg,
+    transparent 290deg,
     var(--color-primary-light) 360deg
   );
   transform: translate(-50%, -50%) rotate(0deg);
-  animation: borderSnake 3s linear infinite;
-  opacity: 1;
+  animation: borderSnake 6s linear infinite;
+  opacity: 0;
+  transition: opacity 0.4s ease;
 }
 
 .premium-card::after {
@@ -132,26 +135,32 @@ body {
   z-index: 1;
   inset: 1px;
   background: #ffffff;
-  border-radius: calc(1rem - 1px);
+  border-radius: calc(1.25rem - 1px);
   transition: background 0.5s;
 }
 
 .premium-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.15);
+  transform: translateY(-6px);
+  border-color: rgba(184, 137, 51, 0.45);
+  box-shadow: 0 22px 45px -15px rgba(184, 137, 51, 0.22);
+}
+
+.premium-card:hover::before {
+  opacity: 1;
 }
 
 .premium-card:hover::after {
-  background: linear-gradient(180deg, #ffffff 0%, #f0f7fb 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #faf6ee 100%);
 }
 
 .premium-card-dark {
   position: relative;
   overflow: hidden;
   border-radius: 1.5rem;
-  background-color: transparent;
-  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-  border: 1px solid transparent;
+  background-color: #09101d;
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  border: 1px solid rgba(228, 193, 113, 0.16);
+  box-shadow: 0 16px 35px -15px rgba(0, 0, 0, 0.5);
 }
 
 .premium-card-dark::before {
@@ -164,11 +173,13 @@ body {
   height: 150%;
   background: conic-gradient(
     transparent 0deg,
-    transparent 270deg,
-    #38bdf8 360deg
+    transparent 290deg,
+    var(--color-primary-light) 360deg
   );
   transform: translate(-50%, -50%) rotate(0deg);
-  animation: borderSnake 3s linear infinite;
+  animation: borderSnake 6s linear infinite;
+  opacity: 0.35;
+  transition: opacity 0.4s ease;
 }
 
 .premium-card-dark::after {
@@ -176,18 +187,23 @@ body {
   position: absolute;
   z-index: 1;
   inset: 1px;
-  background: #09111c;
+  background: linear-gradient(145deg, #0b1220 0%, #070b14 100%);
   border-radius: calc(1.5rem - 1px);
   transition: background 0.5s;
 }
 
 .premium-card-dark:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.15);
+  transform: translateY(-6px);
+  border-color: rgba(228, 193, 113, 0.45);
+  box-shadow: 0 24px 48px -15px rgba(184, 137, 51, 0.2);
+}
+
+.premium-card-dark:hover::before {
+  opacity: 1;
 }
 
 .premium-card-dark:hover::after {
-  background: #0d1624;
+  background: linear-gradient(145deg, #10192b 0%, #090e1a 100%);
 }
 
 @keyframes crystal-shine {

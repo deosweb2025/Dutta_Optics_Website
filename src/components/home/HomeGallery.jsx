@@ -12,7 +12,7 @@ gsap.registerPlugin(ScrollTrigger);
 const HomeGallery = () => {
   const sectionRef = useRef(null);
   const imagesRef = useRef([]);
-  const [selectedImage, setSelectedImage] = useState(null);
+  const [selectedIndex, setSelectedIndex] = useState(null);
   imagesRef.current = [];
 
   const displayImages = [
@@ -68,7 +68,7 @@ const HomeGallery = () => {
                 key={index}
                 ref={el => { if (el) imagesRef.current[index] = el; }}
                 className={`relative group overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 cursor-pointer ${gridClass}`}
-                onClick={() => setSelectedImage(img)}
+                onClick={() => setSelectedIndex(index)}
               >
                 <img
                   src={img}
@@ -101,7 +101,12 @@ const HomeGallery = () => {
           </Link>
         </div>
       </div>
-      <ImageModal image={selectedImage} onClose={() => setSelectedImage(null)} />
+      <ImageModal
+        images={displayImages}
+        currentIndex={selectedIndex}
+        onChangeIndex={setSelectedIndex}
+        onClose={() => setSelectedIndex(null)}
+      />
     </section>
   );
 };

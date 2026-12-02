@@ -10,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 const Gallery = () => {
   const galleryRef = useRef(null);
   const itemsRef = useRef([]);
-  const [selectedImage, setSelectedImage] = useState(null);
+  const [selectedIndex, setSelectedIndex] = useState(null);
 
   // Prevent double-stagger during hot reload
   itemsRef.current = [];
@@ -56,7 +56,7 @@ const Gallery = () => {
                 key={index}
                 ref={el => { if (el) itemsRef.current[index] = el; }}
                 className="aspect-[4/3] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 relative group cursor-pointer"
-                onClick={() => setSelectedImage(img)}
+                onClick={() => setSelectedIndex(index)}
               >
                 <img
                   src={img}
@@ -70,7 +70,12 @@ const Gallery = () => {
         </div>
       </section>
       
-      <ImageModal image={selectedImage} onClose={() => setSelectedImage(null)} />
+      <ImageModal
+        images={siteData.gallery}
+        currentIndex={selectedIndex}
+        onChangeIndex={setSelectedIndex}
+        onClose={() => setSelectedIndex(null)}
+      />
     </main>
   );
 };
