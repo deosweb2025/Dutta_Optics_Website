@@ -1,4 +1,3 @@
-import pic1 from "../assets/images/pic1 (1).jpeg";
 import pic2 from "../assets/images/pic1 (2).jpeg";
 import pic3 from "../assets/images/pic1 (3).jpeg";
 import pic4 from "../assets/images/pic1 (4).jpeg";
@@ -63,7 +62,7 @@ export const siteData = {
   },
 
   images: {
-    hero: pic1,
+    hero: pic20,
     about: headerAbout,
     servicesHeader: headerServices,
     galleryHeader: headerGallery,
@@ -146,8 +145,9 @@ export const siteData = {
   ],
 
   gallery: [
-    pic1, pic2, pic3, pic4, pic5, pic6, pic7, pic8, pic9, pic10,
-    pic11, pic12, pic13, pic14, pic15, pic16, pic17, pic18, pic19, pic20,
-    pic21, pic22, pic23, pic24, pic25
+    pic20, pic21, pic23,
+    pic16, pic10, pic11,
+    pic24, pic2, pic3,
+    pic4, pic5, pic6, pic7, pic8, pic9, pic12, pic13, pic14, pic15, pic17, pic18, pic19, pic22, pic25
   ]
 };

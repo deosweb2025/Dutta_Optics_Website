@@ -6,6 +6,9 @@ import SectionHeading from "../common/SectionHeading";
 import ImageModal from "../common/ImageModal";
 import { siteData } from "../../data/siteData";
 import shopInteriorImage from "../../assets/images/generated_shop_interior.jpg";
+import galleryImg1 from "../../assets/images/pic1 (16).jpeg";
+import galleryImg2 from "../../assets/images/pic1 (5).jpeg";
+import galleryImg3 from "../../assets/images/pic1 (17).jpeg";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -16,10 +19,10 @@ const HomeGallery = () => {
   imagesRef.current = [];
 
   const displayImages = [
-    shopInteriorImage, // Real shop photo provided by user
-    siteData.gallery[2], // pic3
-    siteData.gallery[10], // pic11
-    siteData.gallery[12] // pic13
+    shopInteriorImage,
+    galleryImg1,
+    galleryImg2,
+    galleryImg3
   ];
 
   useEffect(() => {
@@ -67,7 +70,7 @@ const HomeGallery = () => {
               <div 
                 key={index}
                 ref={el => { if (el) imagesRef.current[index] = el; }}
-                className={`relative group overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 cursor-pointer ${gridClass}`}
+                className={`relative group overflow-hidden shadow-sm hover:shadow-xl border border-primary/15 transition-all duration-500 cursor-pointer ${gridClass}`}
                 onClick={() => setSelectedIndex(index)}
               >
                 <img
@@ -83,7 +86,7 @@ const HomeGallery = () => {
                       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
                     </span>
                     <h4 className="text-white font-bold text-xl md:text-2xl tracking-wide drop-shadow-md">
-                      {index === 0 ? "Latest Arrivals" : index === 1 ? "Designer Frames" : index === 2 ? "Sunglasses" : "Premium Lenses"}
+                      {index === 0 ? "Latest Arrivals" : index === 1 ? "Designer Frames" : index === 2 ? "Sunglasses" : "Premium Eyewear"}
                     </h4>
                   </div>
                 </div>
